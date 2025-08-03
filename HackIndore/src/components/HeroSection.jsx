@@ -30,10 +30,10 @@ const HeroSection = () => {
       <div className="relative z-10 text-center max-w-6xl mx-auto px-6">
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent leading-tight">
-            TechHack 2024
+            HackIndore 2025
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
-            Join the ultimate 48-hour coding challenge where innovation meets creativity.
+            Join the ultimate coding challenge where innovation meets creativity.
             Build the future, win amazing prizes, and connect with fellow developers.
           </p>
 
@@ -49,7 +49,7 @@ const HeroSection = () => {
             </div>
             <div className="flex items-center gap-2 bg-card/20 backdrop-blur-sm px-4 py-2 rounded-lg border border-border/50">
               <Trophy className="w-5 h-5 text-secondary" />
-              <span className="font-medium">$50,000 in Prizes</span>
+              <span className="font-medium">Rs.50,000 in Prizes</span>
             </div>
           </div>
 
